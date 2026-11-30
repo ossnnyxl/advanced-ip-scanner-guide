@@ -135,17 +135,17 @@ Right-click a device for shares, HTTP/FTP, RDP/Radmin, or Wake-on-LAN when avail
 Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
 
 
-## Today’s note (2026-11-28)
+## Today’s note (2026-11-30)
 
-**Guide last reviewed:** 2026-11-28  
-We re-checked download links, Windows setup notes, and system requirements for clarity.
+**Guide last reviewed:** 2026-11-30  
+Guide copy was refreshed for Windows download and setup readers.
 
 ### Tip of the day
-After install, launch once and confirm the main window opens before troubleshooting advanced features.
+Prefer architecture-matched Windows installers (x64 on most PCs) over random portable mirrors.
 
 ### Related tools today
-- [Proxifier](https://proxyray.com/proxifier/) — Commercial proxifier to force apps through a proxy.
-- [Alighieri](https://proxyray.com/alighieri/) — SOCKS5-over-TLS companion listener for ProxiFyre setups.
 - [SocksCap64](https://proxyray.com/sockscap64/) — Force selected Windows apps through SOCKS proxies.
+- [Tor Browser](https://proxyray.com/tor-browser/) — Privacy-focused browser routing traffic over Tor.
+- [Outline Client](https://proxyray.com/outline-client/) — Simple Shadowsocks-based client from Jigsaw.
 
 *Auto-refreshed documentation note for [proxyray.com](https://proxyray.com/advanced-ip-scanner/) — Advanced-Ip-Scanner guide.*
