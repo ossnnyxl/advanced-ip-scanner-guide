@@ -1,5 +1,8 @@
 # Advanced-Ip-Scanner — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Advanced-Ip-Scanner setup guide](https://ossnnyxl.github.io/advanced-ip-scanner-guide/)
+
 ---
 
 <table>
